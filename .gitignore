@@ -1,0 +1,5 @@
+# learn-rust (rachel-f-thompson) local ignores
+.idea/
+.cache/
+bin/
+*.test
